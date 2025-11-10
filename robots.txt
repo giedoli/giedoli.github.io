@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://giedoli.github.io/giedoli/sitemap.txt
